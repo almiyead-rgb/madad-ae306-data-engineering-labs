@@ -24,7 +24,7 @@ You are the data engineer for a fictional fulfilment team. Build a **Mini-Lakeho
 | **2 · Validate and build** | Apply the contract, quarantine bad data, merge Silver, publish Gold, and deliberately test the gate and a one-day backfill. | 12 = 9 unique + 2 quarantined + 1 replay; the blocked write keeps the last good Gold version. |
 | **3 · Stream and verify** | Land two file drops with Spark Structured Streaming. Restart the same query, reconcile with Batch, and check the single-order and bulk features agree. | 17 = 12 unique + 3 quarantined + 2 replays; 5 Gold snapshots; replay reads 0 new rows. |
 
-[Compare your run with the reference checks](EXPECTED_RESULTS.md) · [Commit each day and submit](SUBMISSION.md) · [Write your project README](README_GUIDE.md)
+[Compare your run with the reference checks](EXPECTED_RESULTS.md) · [Commit each day and submit](SUBMISSION.md) · [Write your project README](README_GUIDE.md) · [Grading and passing requirements](RUBRIC.md)
 
 ### If something goes wrong
 
