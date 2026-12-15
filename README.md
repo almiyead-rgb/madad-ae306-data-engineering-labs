@@ -12,6 +12,8 @@ You are the data engineer for a fictional fulfilment team. Build a **Mini-Lakeho
 
 **Download alternative:** Open [Madad.ipynb on GitHub](notebooks/Madad.ipynb) and choose **Download raw file**. In [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook** and select it.
 
+**New to GitHub?** [Create your account, create your repo, and submit your project](SUBMISSION.md).
+
 ## What you will do
 
 | Day | Build | Evidence you keep |
