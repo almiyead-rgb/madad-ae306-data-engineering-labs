@@ -2,6 +2,8 @@
 
 You need **your own GitHub repository** and **one cumulative Madad notebook**. The public course repository is where you get the instructions and starter notebook; it is not where you submit your work. You can complete this guide in the browser without Git commands, GitHub CLI, a paid account, or a personal access token.
 
+**New to Colab?** [Learn the notebook workflow first](COLAB_GUIDE.md), then use this page for your GitHub account, repository and final submission.
+
 ## 1. Create and verify your GitHub account
 
 1. If you already have an account you can access, sign in and skip to Step 2. Otherwise, open [GitHub Sign up](https://github.com/signup) and follow the account creation prompts.
