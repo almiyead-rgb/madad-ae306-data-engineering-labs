@@ -45,6 +45,34 @@ First follow the [GitHub account and repository guide](SUBMISSION.md) if you hav
 4. Enter a descriptive commit message and select **Commit changes**. If GitHub says your intended branch is protected, follow the trainer's branch or pull-request process. After the commit, open **notebooks/Madad.ipynb** and check **History** and the latest change.
 5. Next time, repeat the download and upload for the same file path and branch. A browser upload creates a GitHub commit even though Colab is not connected. Do not upload the practice notebook or create a second Madad at a different path.
 
+## Write the capstone narrative in your notebook
+
+Your submitted notebook is the **Madad Capstone Project**, not a copy of the trainer's lesson handout. A reviewer should be able to follow **your explanation → your code → your result** without reading the workshop instructions separately.
+
+### Replace lesson instructions, not working code
+
+- Work only in **your own Drive copy**, not the course repository. Keep the course guide open separately if you still need its instructions.
+- Before the final commit, replace the starter's teaching prompts, instructor directions, and answers-to-fill-in with your own explanation of the completed project. Do not copy course text into your final notebook or paste it into new text cells. You may build on the supplied starter code and synthetic data; credit the [Madad workshop starter](https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs) and distinguish it from your changes and results.
+- Keep the working code, setup, run order, tests, and evidence. Keep useful headings or navigation anchors if you edit the starter in place. Do not delete a code cell while trying to remove lesson text. On the final version, recheck the order and run the notebook from Setup through Day 3.
+
+### Add and format text cells in Colab
+
+1. Select a cell near where the explanation belongs, then click **+ Text**. For an existing text cell, double-click it to edit.
+2. Use one top-level Markdown heading: **Madad | Capstone Project**. Use second-level headings for the project summary, objectives, project stages and final results. Give each stage its own clear heading rather than a long block of text.
+3. In a text cell, `#` creates a title, `##` creates a section heading, `-` starts a bullet, and single backticks mark a short file name or command. Use a short paragraph or a few bullets per cell. Press **Shift+Enter** or click outside the editor to see the rendered text.
+4. Place a text cell **before the code for each stage** so the reader knows what the next cells do. Place a short **result note after the important output** so the reader knows what it proves. Don't paste terminal output or long code into text cells; leave those in the code and output cells.
+
+### What your narrative must cover
+
+- **Project summary:** In your own words, explain who needs the data, the business problem, what you built, and the result of your run. This project prepares reliable shipment features; it does not train or deploy a model.
+- **Project objectives:** State what your pipeline should accomplish and how you checked it. Tie each objective to an observable result, such as preserving raw events, preventing duplicate counting, or keeping data that arrived too late out of a snapshot.
+- **Stage 1 — Batch and Bronze:** Explain the input, why you kept the original payload and provenance, your ETL/ELT comparison, and what the reconciliation showed.
+- **Stage 2 — Quality, Silver and Gold:** Explain the rules you applied, what was accepted or quarantined, how you handled repeats, and how the cutoff controls Gold. Report what the intentional failed check proved and what happened after recovery.
+- **Stage 3 — Streaming and verification:** Explain what generated new inputs, what the checkpoint tracked, the difference between a replay and a new arrival, and whether your Batch/Streaming and feature comparisons matched.
+- **Final results and limitations:** Record your own observed counts and checks, explain your conclusions, and say what the small synthetic run does not show. If a check did not run, write that instead of copying the reference result. At minimum, explain why A16 is not a second Silver event and why E15 does not enter the 09:00 snapshot.
+
+The **notebook text** explains decisions and results next to the work. The **GitHub README** is the short entry point for someone running and reviewing your project. Check both before you submit; they do not need identical wording.
+
 ## 6. Check before you leave or submit
 
 - **In Drive:** the one working **Madad.ipynb** is saved in the right Google account.
