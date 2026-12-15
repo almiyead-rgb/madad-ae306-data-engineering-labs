@@ -4,11 +4,13 @@ You are the data engineer for a fictional fulfilment team. Build a **Mini-Lakeho
 
 ## Start here
 
-1. Open [Madad.ipynb on GitHub](notebooks/Madad.ipynb) and choose **Download raw file**. In [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook** and select it. This works without giving Colab access to a private course repository.
+1. [Open Madad in Colab](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=setup), then select **Copy to Drive** to make your own working copy. No GitHub permission is required to open the workshop notebook.
 2. Select a **CPU** runtime. Run the two **Setup** cells once per session. Wait for **Setup OK** before starting Day 1. Spark and Delta install from the notebook; first setup needs internet. No API keys, GPU, Docker, subscriptions, payment, or local installs.
 3. Run just today's section and its check. Save the same notebook to Drive when prompted. After a runtime restart, open your saved notebook, run Setup, then replay the earlier sections. A notebook save does not preserve the files created on the temporary runtime.
 
-If you can already open private GitHub notebooks in Colab, you can also use these direct jumps: [Setup](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=setup) · [Day 1](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=day1) · [Day 2](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=day2) · [Day 3](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=day3). If a link asks you to grant repository access and you prefer not to, use the download-and-upload steps above.
+**Jump to:** [Setup](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=setup) · [Day 1](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=day1) · [Day 2](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=day2) · [Day 3](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=day3).
+
+**Download alternative:** Open [Madad.ipynb on GitHub](notebooks/Madad.ipynb) and choose **Download raw file**. In [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook** and select it.
 
 ## What you will do
 
