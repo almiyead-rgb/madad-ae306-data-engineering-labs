@@ -45,7 +45,7 @@ See [GitHub's new repository guide](https://docs.github.com/en/repositories/crea
 
 Before the final commit, [write your own capstone narrative in Colab](COLAB_GUIDE.md#write-the-capstone-narrative-in-your-notebook): title, project summary, objectives, stage explanations and your final results. Replace training directions in your submission copy; keep the code and verification cells.
 
-Read the [grading rubric and passing requirements](RUBRIC.md) before reviewing your final evidence.
+Read the [grading rubric and passing requirements](RUBRIC.md) before reviewing your final evidence. Run the [technical self-check](TECHNICAL_SELF_CHECK.md) after Day 3 and paste its latest report into a Text cell at the very end of your notebook before the final commit.
 
 1. From a fresh **Colab CPU** runtime, run Setup and all three sections in order using your submitted version. Confirm the notebook opens and compare your results with [Expected results](EXPECTED_RESULTS.md). Keep your notebook and README current after any correction, and make another commit if needed.
 2. At the end you should have a top-level **README.md** and **notebooks/Madad.ipynb**. Include the technical evidence your README cites: link the relevant notebook output, or add your saved **run_report.json** or short evidence in a separate **evidence** folder. Record the intentional contract rejection and recovery. Explain why A16 is not a new Silver event and why E15 does not enter the 09:00 snapshot. Do not upload data folders, Spark or Delta runtime files, checkpoints, secrets, or real records.
