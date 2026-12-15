@@ -43,6 +43,8 @@ See [GitHub's new repository guide](https://docs.github.com/en/repositories/crea
 
 ## 5. Finish and check the reviewer’s access
 
+Before the final commit, [write your own capstone narrative in Colab](COLAB_GUIDE.md#write-the-capstone-narrative-in-your-notebook): title, project summary, objectives, stage explanations and your final results. Replace training directions in your submission copy; keep the code and verification cells.
+
 Read the [grading rubric and passing requirements](RUBRIC.md) before reviewing your final evidence.
 
 1. From a fresh **Colab CPU** runtime, run Setup and all three sections in order using your submitted version. Confirm the notebook opens and compare your results with [Expected results](EXPECTED_RESULTS.md). Keep your notebook and README current after any correction, and make another commit if needed.
