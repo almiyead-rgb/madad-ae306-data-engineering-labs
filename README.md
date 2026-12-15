@@ -2,6 +2,8 @@
 
 You are the data engineer for a fictional fulfilment team. Build a **Mini-Lakehouse** that keeps raw shipment events, produces one trusted Silver event per ID, and prepares point-in-time order features. Finish the same notebook over three days. No model training or separate project.
 
+**Student website:** [Open the Madad workshop portal](https://almiyead-rgb.github.io/madad-ae306-data-engineering-labs/).
+
 ## Start here
 
 1. [Open Madad in Colab](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=setup), then select **Copy to Drive** to make your own working copy. No GitHub permission is required to open the workshop notebook.
