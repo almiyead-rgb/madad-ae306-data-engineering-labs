@@ -12,6 +12,8 @@ You are the data engineer for a fictional fulfilment team. Build a **Mini-Lakeho
 
 **Download alternative:** Open [Madad.ipynb on GitHub](notebooks/Madad.ipynb) and choose **Download raw file**. In [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook** and select it.
 
+**Final submission:** Your own Madad repository must be **Public** when you submit and stay public until grading is complete. [Check visibility and prepare your submission](SUBMISSION.md#5-finish-and-check-the-reviewers-access).
+
 **New to GitHub?** [Create your account, create your repo, and submit your project](SUBMISSION.md).
 
 **Set up your own project repo:** [Add the SDAIA course topic and organise your files](REPOSITORY_GUIDE.md).
