@@ -14,6 +14,8 @@ You are the data engineer for a fictional fulfilment team. Build a **Mini-Lakeho
 
 **New to GitHub?** [Create your account, create your repo, and submit your project](SUBMISSION.md).
 
+**New to notebooks?** [Start with the Colab guide: sign in, write and run code, save to Drive, and commit to GitHub](COLAB_GUIDE.md).
+
 ## What you will do
 
 | Day | Build | Evidence you keep |
