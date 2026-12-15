@@ -1,21 +1,61 @@
-# Save your work and submit
+# GitHub guide: from your first account to your final Madad submission
 
-## Before Day 1
+You need **your own GitHub repository** and **one cumulative Madad notebook**. The public course repository is where you get the instructions and starter notebook; it is not where you submit your work. You can complete this guide in the browser without Git commands, GitHub CLI, a paid account, or a personal access token.
 
-Create **your own** GitHub repository, for example `madad-<student-id>`. Use private visibility unless your trainer tells you to publish. Save a personal Colab copy of the course notebook and keep its filename as `Madad.ipynb`. Do not write to the course repository.
+## 1. Create and verify your GitHub account
 
-## At the end of each day
+1. If you already have an account you can access, sign in and skip to Step 2. Otherwise, open [GitHub Sign up](https://github.com/signup) and follow the account creation prompts.
+2. Choose a username that you can recognise later. Confirm that you can access the email address you enter. Complete GitHub's verification prompts and verify your email as directed. Use the free account; no payment details are required for this workshop.
+3. Sign in. Click your profile icon and choose **Your profile**. Your username is the first part of your repository links. The display name on your profile may be different. Before creating or saving a repo, check that you are signed in to the intended account.
+4. If GitHub asks you to set up two-factor authentication, follow the on-screen setup and keep your recovery codes somewhere private. Never put a password, recovery code, token, or verification code in your project.
 
-1. Add a short note in that day's notebook section: what changed, what you tested, and the result.
-2. In Colab, choose **File → Save a copy in GitHub** if your account is connected. Select **your** repository and branch, set the same path `notebooks/Madad.ipynb`, and enter a message such as `Day 1: land the initial batch`, `Day 2: validate and publish`, or `Day 3: reconcile and submit`.
-3. If GitHub integration is unavailable, download your current `.ipynb` from Colab and use **Add file → Upload files** in the correct GitHub folder to update the same path. Verify the commit in GitHub. Ctrl+S in Colab does not create a GitHub commit.
+See [GitHub's account creation guide](https://docs.github.com/en/account-and-profile/how-tos/account-management/creating-an-account-on-github).
 
-## End of Day 3
+## 2. Create your own repository
 
-Submit your repo or final commit link through the channel your trainer specified. Include:
+1. While signed in, open [New repository](https://github.com/new), or use the **+** menu and choose **New repository**.
+2. In **Owner**, choose your own account. Give the repository a simple name, for example **madad-yourusername**. Add a short description if you want.
+3. Select **Private** unless your trainer specifically asks for a public submission. Private does not mean the trainer can already see it; review access is a separate step below.
+4. Turn on **Add README** so GitHub creates the first commit and a default branch. Leave the other options unchanged unless your trainer says otherwise. Click **Create repository**.
+5. On the repo’s **Code** page, check that the path shows **your username / your repo name**, that the README appears, and that the default branch is visible. It is typically named **main**. Use your actual branch name if it differs. Bookmark the **Code** page.
+6. Open your top-level README and use the pencil icon to write about your project. Follow [Write your own project README](README_GUIDE.md) when you add the problem, architecture, run steps and evidence. Do not paste the course README as your own.
 
-- **One notebook:** `notebooks/Madad.ipynb`, with your three checkpoints and notes.
-- **[README.md](README_GUIDE.md):** problem and audience, a short layer diagram, run order from a fresh CPU session, cutoff rule, your check results and limitations.
-- **Evidence:** the printed or saved `run_report.json`, plus the intentional failure and recovery result. Explain why A16 is not a new Silver event and why E15 does not appear at 09:00.
+See [GitHub's new repository guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
-Run through your saved notebook in a fresh runtime before you send the link. If the repo is private, follow your trainer's access instructions. Never submit API keys, real records, Delta files or temporary checkpoints.
+## 3. Save your first notebook commit
+
+1. [Open Madad in Colab](https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=setup), choose **Copy to Drive**, and open the copy. Name it **Madad.ipynb**. Complete today's lab in that copy; you will continue it tomorrow.
+2. In your working Colab copy, choose **File → Save a copy in GitHub**. If Colab asks you to connect GitHub, confirm the account and, for a private repo, allow private repository access only if you are comfortable with that permission. If your organisation restricts it, you can use the browser upload method below instead. You do not need to generate a token.
+3. In the save form, select **your repo**, the **same branch you intend to submit**, and enter the complete file path **notebooks/Madad.ipynb**. Use a descriptive commit message, such as **Day 1: land and verify the batch**. Confirm the save. Do not select the official course repository.
+4. Open your repo in GitHub, switch to the branch you just used, and navigate to **notebooks → Madad.ipynb**. Confirm the new commit message appears in the file or branch history and that the notebook is the one you just edited. If an overwrite prompt appears when saving on Day 2 or Day 3, check the owner, branch and path before updating your own file.
+
+**Browser upload alternative:** In Colab, use **File → Download → Download .ipynb**. Keep the downloaded name **Madad.ipynb**; remove a download-added suffix such as **(1)**. If the folder does not exist, use **Add file → Create new file** in your GitHub repo, enter **notebooks/.gitkeep**, and commit that small empty file (or one comment line). Open the **notebooks** folder, choose **Add file → Upload files**, upload the current copy, and commit it. Use this exact same folder and name for later versions. Check that you did not accidentally create a second notebook at the root or in another folder. [GitHub's upload guide](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
+
+## 4. Keep one notebook and record your progress daily
+
+- **Day 1:** Commit the notebook with the Bronze results and your checkpoint note.
+- **Day 2:** Open the **same Drive copy**, continue its Day 2 section, and commit the updated **notebooks/Madad.ipynb** on the same branch. Record your quality-gate result.
+- **Day 3:** Continue the Day 3 section, check the replay and reconciliation, and commit the updated notebook to that same path. Finish the README with your own results and document any checks that did not run.
+- In your notes, explain what you changed, what you checked, and what result you observed. Keep one file, not three notebooks or a ZIP for each day. GitHub keeps earlier versions in **History**.
+- **A Colab save and a GitHub commit are different.** Saving the Drive copy does not push to GitHub. Use **Save a copy in GitHub** or the browser upload workflow each day. A Colab runtime reset also discards temporary tables and the checkpoint. In a fresh session, run Setup and replay earlier sections before running the current day.
+
+## 5. Finish and check the reviewer’s access
+
+1. From a fresh **Colab CPU** runtime, run Setup and all three sections in order using your submitted version. Confirm the notebook opens and compare your results with [Expected results](EXPECTED_RESULTS.md). Keep your notebook and README current after any correction, and make another commit if needed.
+2. At the end you should have a top-level **README.md** and **notebooks/Madad.ipynb**. Include the technical evidence your README cites: link the relevant notebook output, or add your saved **run_report.json** or short evidence in a separate **evidence** folder. Record the intentional contract rejection and recovery. Explain why A16 is not a new Silver event and why E15 does not enter the 09:00 snapshot. Do not upload data folders, Spark or Delta runtime files, checkpoints, secrets, or real records.
+3. If your repo is **private**, use the access method given by your trainer. If asked to invite them to a personal repository, go to **Settings → Collaborators → Add people** (the access screen may also be called **Manage access**), select the **exact username provided by the trainer**, and send the invitation. They must accept it before they can read your repo. GitHub personal-repo collaborators can have write access, so invite only the person your trainer specifies. If asked for another review route, use that instead. Do not make your repo public just to bypass a pending invitation.
+4. Open the root README and notebook directly on GitHub. Check that they are on the branch you will submit, relative links work, and **History** shows your progress. If your repo is public, check the repository link in a signed-out or private browser window. If private, check the invitation status and tell your trainer if it is pending.
+
+## 6. Submit the GitHub link
+
+Copy your repository URL from its **Code** page and submit it through the channel your trainer specified. Include the branch name if it is not the default. If the trainer requests an exact version, open **Commits**, select your final commit, and copy that commit’s URL as well. Submit the link to **your project**, not the course repo, the Colab share link, the GitHub profile page, or a screenshot.
+
+### Quick fixes
+
+| Problem | What to check |
+| --- | --- |
+| GitHub cannot find the repo | Check the username, owner and spelling. For a private repo, use the correct account and confirm reviewer access. |
+| Colab does not show your repo or branch | Ensure GitHub created the first commit and you connected the right account. Use the browser upload alternative instead of making the repo public. |
+| The notebook on GitHub looks old | Check the branch, file path and latest commit message. Saving to Drive alone cannot update GitHub. |
+| You see several copies of Madad | Choose the current version and commit it to **notebooks/Madad.ipynb**. Submit only that path; don't delete files with work you still need. |
+| You cannot change a protected branch | Follow the trainer's required branch or pull-request workflow instead of trying to bypass protection. |
