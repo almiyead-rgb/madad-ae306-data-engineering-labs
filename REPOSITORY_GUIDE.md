@@ -1,6 +1,6 @@
 # GitHub topic and repository architecture for Madad
 
-Use your **own** Madad repository and the branch you plan to submit. You can do everything in the browser. This guide does not add a deliverable, change the grading rubric, or require a public repository.
+Use your **own** Madad repository and the branch you plan to submit. You can do everything in the browser. This guide does not add a deliverable. Your final repository must be **Public** at submission and stay public until grading is complete.
 
 ## 1. Add the SDAIA course topic
 
@@ -13,7 +13,7 @@ A GitHub **topic** labels the repository. It does not tag a person, create a Git
 
 ### Credit the source in your README
 
-Open the root **README.md**, select the pencil icon, and add a short reference to [SDAIA Academy AE-306](https://sdaiaacademy.github.io/ae-306/) and the [Madad lab repository](https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs). Explain in your own words that you built a Madad workshop implementation based on the Academy reference. The topic alone is not a source citation. You do not need to mention an account with `@` or contact the Academy. A reviewer invitation is a separate step: use only the username and submission route provided by your trainer.
+Open the root **README.md**, select the pencil icon, and add a short reference to [SDAIA Academy AE-306](https://sdaiaacademy.github.io/ae-306/) and the [Madad lab repository](https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs). Explain in your own words that you built a Madad workshop implementation based on the Academy reference. The topic alone is not a source citation. You do not need to mention an account with `@` or contact the Academy. For grading, follow the trainer’s submission route and send your public project link. No reviewer invitation is required.
 
 [GitHub Docs: repository topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
 
@@ -41,6 +41,6 @@ A short flow written in plain text is enough. A diagram is optional. The reposit
 
 - Open the README and `notebooks/Madad.ipynb` on the review branch. Open every file link you added and check that your final report is visible in the notebook.
 - Use **History** to confirm your three daily checkpoint commits. Check that the results you describe match the submitted notebook.
-- Keep your repository private unless your trainer directs otherwise. Confirm reviewer access as described in the [submission guide](SUBMISSION.md#5-finish-and-check-the-reviewers-access). Submit your own repository URL and the branch or commit if requested.
+- Confirm your repository is **Public** and the submitted version opens while signed out, as described in the [submission guide](SUBMISSION.md#5-finish-and-check-the-reviewers-access). Keep it public through grading. Submit your own repository URL and the branch or commit if requested.
 
 [GitHub Docs: creating files and subdirectories](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files) · [Madad grading requirements](RUBRIC.md)
