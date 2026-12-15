@@ -22,6 +22,8 @@ See [GitHub's account creation guide](https://docs.github.com/en/account-and-pro
 5. On the repo’s **Code** page, check that the path shows **your username / your repo name**, that the README appears, and that the default branch is visible. It is typically named **main**. Use your actual branch name if it differs. Bookmark the **Code** page.
 6. Open your top-level README and use the pencil icon to write about your project. Follow [Write your own project README](README_GUIDE.md) when you add the problem, architecture, run steps and evidence. Do not paste the course README as your own.
 
+Once your repo is ready, [add the SDAIA course topic and explain your repository and data architecture](REPOSITORY_GUIDE.md). Keep one notebook and use the same submission branch.
+
 See [GitHub's new repository guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository).
 
 ## 3. Save your first notebook commit
