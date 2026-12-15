@@ -21,7 +21,7 @@ See [GitHub’s steps for creating a file](https://docs.github.com/en/repositori
 
 ## 3. Give someone a clean run path
 
-- Start with your committed **Madad.ipynb**. Explain how to open it in Colab. For a private repository, the reviewer can download it from GitHub and upload it to Colab after access is granted. If you include an Open in Colab link, point it at **your** repository and notebook path and test it with the intended access.
+- Start with your committed **Madad.ipynb**. Explain how to open it in Colab. If you include an Open in Colab link, point it at **your** repository and notebook path and test it with the intended access.
 - Specify **Colab CPU** and the run order: two Setup cells first, then Day 1, Day 2 and Day 3 in order. Tell the reader to wait for **Setup OK**. Say that the first setup needs internet for dependencies; it needs no API key, Docker, GPU or paid service. Record the versions shown by your own run, not versions you assume.
 - Explain the difference between a **fresh runtime** and a **repeat run in the same runtime**. A reset discards temporary tables and the checkpoint; rerun Setup and the earlier sections to rebuild. A rerun on the same checkpoint and same files should not ingest those files again.
 
@@ -39,5 +39,5 @@ Write your own observed numbers after the final run. If a check did not run, say
 - The root README opens and explains the project in your words. It points to your notebook, not just the course repository.
 - A reviewer could start from a fresh Colab session using your instructions. If you did not make a clean rerun, mark that as unverified.
 - The reported numbers match your own notebook output; links and the intended submission branch or commit work.
-- No credentials, personal data, real order records, runtime checkpoints or Delta data folders are committed. If your repo is private, grant reviewer access through your trainer's instructions.
+- No credentials, personal data, real order records, runtime checkpoints or Delta data folders are committed. Before submitting, confirm your repository is **Public** and both required files open while signed out. Keep it public through grading.
 - Follow the [course submission instructions](SUBMISSION.md) for saving the notebook and submitting your repository or final commit link.
