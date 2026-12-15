@@ -16,7 +16,7 @@ Submit the link to **your own GitHub repository**, with the review branch or exa
 1. **One cumulative notebook:** `notebooks/Madad.ipynb`, with Setup and all three days, plus your checkpoint notes.
 2. **A root README:** your explanation of the problem, architecture, run steps, results and limitations. See [the README guide](README_GUIDE.md).
 3. **Your run evidence:** visible notebook outputs or an attached report in your repository, including the deliberate quality-gate failure and recovery, plus the final Day 3 quality report. A screenshot or extra evidence file is not required if the output is available in the notebook. A fixed number copied into the README is not run evidence.
-4. **A commit trail and reviewer access:** a meaningful checkpoint commit for each day, and access to the version you submit. Drive or the public starter notebook link alone is not a submission. Either saving from Colab or manually uploading to GitHub is acceptable; [see the submission guide](SUBMISSION.md).
+4. **A commit trail and reviewer access:** a meaningful checkpoint commit for each day. Your own GitHub repository must be **Public** at submission and must remain public until grading is complete. Drive or the public starter notebook link alone is not a submission. Either saving from Colab or manually uploading to GitHub is acceptable; [see the submission guide](SUBMISSION.md).
 
 Use only the supplied synthetic data for the scored run. Do not include real records, personal data, credentials or temporary runtime folders. No GPU, paid service, external broker, production deployment, separate presentation, or model training is required.
 
@@ -38,7 +38,7 @@ Use [Expected results](EXPECTED_RESULTS.md) to compare your run. The deliberate 
 | --- | --- | ---: |
 | **README** | Explain the business problem, user and scope **(2)**; describe the layers and provide a clean run path **(3)**; report your observed checks with clear evidence links or cell references and state limitations **(3)**. | **8** |
 | **GitHub progress history** | One meaningful committed checkpoint per day in your own repo, all updating the same project notebook. **2 points per day**; it does not matter whether you used Colab or uploaded manually. | **6** |
-| **Submission and repository** | Submit the correct repository or commit and identify the review version **(2)**; put the cumulative notebook and root README in the required locations **(2)**; ensure the trainer can open the submission without needing a different link or a pending permission **(2)**. | **6** |
+| **Submission and repository** | Submit the correct repository or commit and identify the review version **(2)**; put the cumulative notebook and root README in the required locations **(2)**; keep the repository **Public** so the trainer can open the submitted version without a sign-in or invitation **(2)**. | **6** |
 | | **Administrative subtotal** | **20** |
 | | **Final project score** | **100** |
 
@@ -46,4 +46,4 @@ Use [Expected results](EXPECTED_RESULTS.md) to compare your run. The deliberate 
 
 Each parenthesised item or per-day checkpoint is scored separately. You earn **full points** when the evidence meets that item, **half** when there is useful but incomplete evidence, and **zero** when it is absent, incorrect, or cannot be demonstrated. Unaffected items can still earn points even if one step fails. If your link is inaccessible, the evidence cannot be reviewed until access is resolved through the trainer; it is not an automatic project pass or an automatic grade for work the trainer has not reviewed.
 
-Before submitting, reopen the GitHub link you plan to share, check the branch and access, and make sure the numbers in your README match the notebook you actually committed.
+Before submitting, open the GitHub link in a signed-out or private browser window, check that the review branch is publicly accessible, and make sure the numbers in your README match the notebook you actually committed.
