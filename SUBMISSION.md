@@ -43,6 +43,8 @@ See [GitHub's new repository guide](https://docs.github.com/en/repositories/crea
 
 ## 5. Finish and check the reviewer’s access
 
+Read the [grading rubric and passing requirements](RUBRIC.md) before reviewing your final evidence.
+
 1. From a fresh **Colab CPU** runtime, run Setup and all three sections in order using your submitted version. Confirm the notebook opens and compare your results with [Expected results](EXPECTED_RESULTS.md). Keep your notebook and README current after any correction, and make another commit if needed.
 2. At the end you should have a top-level **README.md** and **notebooks/Madad.ipynb**. Include the technical evidence your README cites: link the relevant notebook output, or add your saved **run_report.json** or short evidence in a separate **evidence** folder. Record the intentional contract rejection and recovery. Explain why A16 is not a new Silver event and why E15 does not enter the 09:00 snapshot. Do not upload data folders, Spark or Delta runtime files, checkpoints, secrets, or real records.
 3. If your repo is **private**, use the access method given by your trainer. If asked to invite them to a personal repository, go to **Settings → Collaborators → Add people** (the access screen may also be called **Manage access**), select the **exact username provided by the trainer**, and send the invitation. They must accept it before they can read your repo. GitHub personal-repo collaborators can have write access, so invite only the person your trainer specifies. If asked for another review route, use that instead. Do not make your repo public just to bypass a pending invitation.
