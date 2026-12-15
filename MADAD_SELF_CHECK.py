@@ -154,6 +154,16 @@ def madad_self_check(env=None):
         return expect(Counter(a) == Counter(wanted), "Gold must match the five expected order/warehouse labels, with no missing label or multiplied join row.")
 
     def cutoff_gold():
+        from pyspark.sql import functions as F
+        persisted = table("GOLD")
+        expect("as_of" in persisted.columns, "Gold is missing its as_of timestamp.")
+        timestamps = get_rows(persisted.select("snapshot_day", "order_id",
+            F.col("as_of").cast("timestamp").cast("long").alias("as_of_epoch")),
+            ("snapshot_day", "order_id", "as_of_epoch"), "Gold UTC cutoffs")
+        expected = [(d, oid, int(datetime.fromisoformat(f"{d}T09:00:00+00:00").timestamp()))
+                    for d, oid, *_ in GOLD]
+        expect(Counter(timestamps) == Counter(expected),
+               "A stored Gold as_of timestamp is not 09:00 UTC on its snapshot date. Check the saved cutoff, not only the feature values.")
         a = [x for x in collected("GOLD", GOLD_COLS) if x[0] == D10]
         wanted = [x for x in GOLD if x[0] == D10]
         return expect(Counter(a) == Counter(wanted), f"Published 09:00 Gold does not match the known answers; check O2/E15, O3/E06 and date {D10}.")
@@ -208,10 +218,25 @@ def madad_self_check(env=None):
         commits = cp / "commits"
         if not commits.is_dir():
             raise Pending("There are no checkpoint commits in this runtime.")
-        records = [p for p in commits.iterdir() if p.name.isdigit() and p.is_file()]
-        operations = history("BRONZE").where("operation = 'STREAMING UPDATE'").count()
-        return expect(len(records) >= 2 and operations >= 2,
-                      f"Observed {len(records)} checkpoint commits and {operations} Delta stream writes; expected at least two of each.")
+        metadata = cp / "metadata"
+        if not metadata.is_file():
+            raise Pending("No stream ID in this checkpoint. Run Day 3 watch using the same checkpoint path.")
+        query_id = json.loads(metadata.read_text(encoding="utf-8")).get("id")
+        expect(isinstance(query_id, str) and bool(query_id), "The checkpoint metadata has no valid stream ID.")
+        records = {p.name for p in commits.iterdir() if p.name.isdigit() and p.is_file()}
+        writes = history("BRONZE").where("operation = 'STREAMING UPDATE'").select(
+            "operationParameters", "operationMetrics").collect()
+        matching = {}
+        for row in writes:
+            params, metrics = row.operationParameters or {}, row.operationMetrics or {}
+            epoch = params.get("epochId")
+            if params.get("queryId") == query_id and epoch in records:
+                n = int(metrics.get("numOutputRows", "0"))
+                if n > 0:
+                    matching[epoch] = n
+        return expect(len(matching) == 2 and sorted(matching.values()) == [2, 3],
+                      f"This specific checkpoint must match two Bronze Delta stream writes of 2 and 3 rows; "
+                      f"found matching batch sizes {sorted(matching.values())}. Use the Day 3 checkpoint tied to Bronze.")
 
     def batch_silver():
         ref = need("reference")
@@ -282,7 +307,8 @@ def madad_self_check(env=None):
     reserve = sum(n for n, _ in manual)
     assert covered == 65 and covered + reserve == 80
     lines = [
-        "# Madad technical self-check", f"Run: {datetime.now(timezone.utc).isoformat(timespec='seconds')}",
+        "# Madad technical self-check", "Checker revision: 2026-12-15 r2.",
+        f"Run: {datetime.now(timezone.utc).isoformat(timespec='seconds')}",
         f"**Automatically verified technical points: {earned:g} / {covered}.**",
         f"**Trainer review: {reserve} additional technical points; not scored here.**",
         "Administrative points (20), attendance, and the final score out of 100 are not assessed here.",
@@ -303,3 +329,4 @@ def madad_self_check(env=None):
 
 
 print(madad_self_check())
+
