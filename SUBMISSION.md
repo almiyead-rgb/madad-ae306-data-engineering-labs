@@ -17,7 +17,7 @@ See [GitHub's account creation guide](https://docs.github.com/en/account-and-pro
 
 1. While signed in, open [New repository](https://github.com/new), or use the **+** menu and choose **New repository**.
 2. In **Owner**, choose your own account. Give the repository a simple name, for example **madad-yourusername**. Add a short description if you want.
-3. Select **Private** unless your trainer specifically asks for a public submission. Private does not mean the trainer can already see it; review access is a separate step below.
+3. Select **Public** for this workshop project if it will contain only material safe to share. If you prefer to work privately first, [switch to Public before submitting](#5-finish-and-check-the-reviewers-access). The repository must remain public until grading is complete.
 4. Turn on **Add README** so GitHub creates the first commit and a default branch. Leave the other options unchanged unless your trainer says otherwise. Click **Create repository**.
 5. On the repo’s **Code** page, check that the path shows **your username / your repo name**, that the README appears, and that the default branch is visible. It is typically named **main**. Use your actual branch name if it differs. Bookmark the **Code** page.
 6. Open your top-level README and use the pencil icon to write about your project. Follow [Write your own project README](README_GUIDE.md) when you add the problem, architecture, run steps and evidence. Do not paste the course README as your own.
@@ -51,19 +51,19 @@ Read the [grading rubric and passing requirements](RUBRIC.md) before reviewing y
 
 1. From a fresh **Colab CPU** runtime, run Setup and all three sections in order using your submitted version. Confirm the notebook opens and compare your results with [Expected results](EXPECTED_RESULTS.md). Keep your notebook and README current after any correction, and make another commit if needed.
 2. At the end you should have a top-level **README.md** and **notebooks/Madad.ipynb**. Include the technical evidence your README cites: link the relevant notebook output, or add your saved **run_report.json** or short evidence in a separate **evidence** folder. Record the intentional contract rejection and recovery. Explain why A16 is not a new Silver event and why E15 does not enter the 09:00 snapshot. Do not upload data folders, Spark or Delta runtime files, checkpoints, secrets, or real records.
-3. If your repo is **private**, use the access method given by your trainer. If asked to invite them to a personal repository, go to **Settings → Collaborators → Add people** (the access screen may also be called **Manage access**), select the **exact username provided by the trainer**, and send the invitation. They must accept it before they can read your repo. GitHub personal-repo collaborators can have write access, so invite only the person your trainer specifies. If asked for another review route, use that instead. Do not make your repo public just to bypass a pending invitation.
-4. Open the root README and notebook directly on GitHub. Check that they are on the branch you will submit, relative links work, and **History** shows your progress. If your repo is public, check the repository link in a signed-out or private browser window. If private, check the invitation status and tell your trainer if it is pending.
+3. Make sure your own project repository is **Public**. If it is private, check the files, notebook outputs, and commit history for anything sensitive first. On GitHub use **Settings → General → Danger Zone → Change repository visibility → Change visibility**, select **Public**, and follow the confirmation prompts. Do not make a repo public if it contains personal data, real records, or credentials, including in earlier commits. If you previously committed a secret, revoke or rotate it and contact the trainer before publishing. [GitHub's visibility guide](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility).
+4. Open your submitted link in a signed-out or private browser window. Confirm that the root **README.md** and **notebooks/Madad.ipynb** on the review branch both open without signing in. Check your relative links and **History** in GitHub. Leave your repository **Public** until the trainer completes grading; no collaborator invitation is needed.
 
 ## 6. Submit the GitHub link
 
-Copy your repository URL from its **Code** page and submit it through the channel your trainer specified. Include the branch name if it is not the default. If the trainer requests an exact version, open **Commits**, select your final commit, and copy that commit’s URL as well. Submit the link to **your project**, not the course repo, the Colab share link, the GitHub profile page, or a screenshot.
+Copy your **public** repository URL from its **Code** page and submit it through the channel your trainer specified. Include the branch name if it is not the default. If the trainer requests an exact version, open **Commits**, select your final commit, and copy that commit’s URL as well. Submit the link to **your project**, not the course repo, the Colab share link, the GitHub profile page, or a screenshot.
 
 ### Quick fixes
 
 | Problem | What to check |
 | --- | --- |
-| GitHub cannot find the repo | Check the username, owner and spelling. For a private repo, use the correct account and confirm reviewer access. |
-| Colab does not show your repo or branch | Ensure GitHub created the first commit and you connected the right account. Use the browser upload alternative instead of making the repo public. |
+| GitHub shows 404 in a signed-out window | Check the owner, repository name and branch. Verify the repository is **Public** and try again. |
+| Colab does not show your repo or branch | Ensure GitHub created the first commit and you connected the right account. If it still does not appear, use the browser upload method; GitHub visibility is checked separately at submission. |
 | The notebook on GitHub looks old | Check the branch, file path and latest commit message. Saving to Drive alone cannot update GitHub. |
 | You see several copies of Madad | Choose the current version and commit it to **notebooks/Madad.ipynb**. Submit only that path; don't delete files with work you still need. |
 | You cannot change a protected branch | Follow the trainer's required branch or pull-request workflow instead of trying to bypass protection. |
