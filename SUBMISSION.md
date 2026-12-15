@@ -15,7 +15,7 @@ Create **your own** GitHub repository, for example `madad-<student-id>`. Use pri
 Submit your repo or final commit link through the channel your trainer specified. Include:
 
 - **One notebook:** `notebooks/Madad.ipynb`, with your three checkpoints and notes.
-- **README.md:** problem and audience, a short layer diagram, run order from a fresh CPU session, cutoff rule, your check results and limitations.
+- **[README.md](README_GUIDE.md):** problem and audience, a short layer diagram, run order from a fresh CPU session, cutoff rule, your check results and limitations.
 - **Evidence:** the printed or saved `run_report.json`, plus the intentional failure and recovery result. Explain why A16 is not a new Silver event and why E15 does not appear at 09:00.
 
 Run through your saved notebook in a fresh runtime before you send the link. If the repo is private, follow your trainer's access instructions. Never submit API keys, real records, Delta files or temporary checkpoints.
