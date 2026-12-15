@@ -78,6 +78,6 @@ The **notebook text** explains decisions and results next to the work. The **Git
 - **In Drive:** the one working **Madad.ipynb** is saved in the right Google account.
 - **In GitHub:** your latest commit shows your work in **notebooks/Madad.ipynb** on the submission branch. Your root **README.md** explains your actual run.
 - **If something stops:** **NameError** after a restart usually means an earlier cell has not been run; replay in order. A notebook that opens but won't let you edit is usually the original; use **Copy to Drive**. If the wrong repo appears in Colab or authorization is blocked, use Option B.
-- **For your trainer:** submit your own GitHub repository or final commit link as described in [GitHub and submission instructions](SUBMISSION.md). A Drive link, screenshot or link to the public starter is not the project submission.
+- **For your trainer:** submit your own **public** GitHub repository or final commit link as described in [GitHub and submission instructions](SUBMISSION.md). A Drive link, screenshot or link to the public starter is not the project submission.
 
 References: [Google Colab FAQ](https://research.google.com/colaboratory/faq.html) · [Google Colab's GitHub walkthrough](https://github.com/googlecolab/colabtools/blob/main/notebooks/colab-github-demo.ipynb) · [GitHub's file upload guide](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
